@@ -1,8 +1,8 @@
-HANDELSDAG=2026-11-25
-CIJFERSCORE=2
+HANDELSDAG=2026-11-27
+CIJFERSCORE=1
 NIEUWS=0
-TOTAAL=2
-NIVEAU=OPLETTEN
-KANS_GROOT3=0.111
-AAN=model,gvz
-TEKST=Geen USD-berichten met hoge impact vandaag (dag na Thanksgiving, rustige handel). In zoekresultaten van de laatste 2 dagen geen acute schok of nieuw goudthema gevonden.
+TOTAAL=1
+NIVEAU=RUSTIG
+KANS_GROOT3=0.033
+AAN=gvz
+TEKST=Geen kernberichten vandaag in de kalender (NFP volgt vrijdag 4 dec). Zoekresultaten bevatten geen nieuws van de laatste 2 dagen; geen acute schok vastgesteld.
