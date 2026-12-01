@@ -1,8 +1,8 @@
-HANDELSDAG=2026-11-27
-CIJFERSCORE=1
+HANDELSDAG=2026-11-30
+CIJFERSCORE=0
 NIEUWS=0
-TOTAAL=1
+TOTAAL=0
 NIVEAU=RUSTIG
-KANS_GROOT3=0.033
-AAN=gvz
-TEKST=Geen kernberichten vandaag in de kalender (NFP volgt vrijdag 4 dec). Zoekresultaten bevatten geen nieuws van de laatste 2 dagen; geen acute schok vastgesteld.
+KANS_GROOT3=0.019
+AAN=-
+TEKST=Geen kernbericht vandaag in de USD-kalender (NFP pas vrijdag 4 dec); geen recente schokken gevonden in zoekresultaten van de laatste 2 dagen.
