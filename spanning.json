@@ -1,33 +1,33 @@
 {
- "gemaakt": "2026-12-01T05:16Z",
- "handelsdag": "2026-11-30",
- "goud_slot": 3665.8,
+ "gemaakt": "2026-12-02T05:16Z",
+ "handelsdag": "2026-12-01",
+ "goud_slot": 3627.7,
  "cijferscore": 0,
  "signalen": {
   "model": {
    "aan": false,
-   "waarde": 0.074,
-   "uitleg": "kans op >= 3% bereik 7% (aan vanaf 15%)"
+   "waarde": 0.088,
+   "uitleg": "kans op >= 3% bereik 9% (aan vanaf 15%)"
   },
   "gvz": {
    "aan": false,
-   "waarde": 30.34,
-   "uitleg": "GVZ 30.3, rang 0.78, -13% in 5 d (aan bij rang >= 0,80 of +5%)"
+   "waarde": 29.3,
+   "uitleg": "GVZ 29.3, rang 0.74, -6% in 5 d (aan bij rang >= 0,80 of +5%)"
   },
   "reele_rente": {
    "aan": false,
-   "waarde": -0.09,
-   "uitleg": "10j reele rente -0.09 pp in 5 d (aan vanaf +0,20; enige met richting: goud omlaag)"
+   "waarde": 0.01,
+   "uitleg": "10j reele rente +0.01 pp in 5 d (aan vanaf +0,20; enige met richting: goud omlaag)"
   },
   "bodem_top": {
    "aan": false,
-   "waarde": 2.17,
-   "uitleg": "2.2 ATR boven de 250d-bodem, 17.4 ATR onder de top (aan binnen 1)"
+   "waarde": 1.83,
+   "uitleg": "1.8 ATR boven de 250d-bodem, 17.7 ATR onder de top (aan binnen 1)"
   },
   "aandelen": {
    "aan": false,
-   "waarde": 0.063,
-   "uitleg": "S&P +0.6% vandaag / +6.3% in 5 d, VIX -18% in 5 d"
+   "waarde": 0.023,
+   "uitleg": "S&P +0.8% vandaag / +2.3% in 5 d, VIX -27% in 5 d"
   }
  },
  "kans_volgende_dag": {
@@ -36,7 +36,7 @@
   "val5_2d": 0.007
  },
  "nieuws": 0,
- "nieuws_tekst": "Geen kernbericht vandaag in de USD-kalender (NFP pas vrijdag 4 dec); geen recente schokken gevonden in zoekresultaten van de laatste 2 dagen.",
+ "nieuws_tekst": "Geen USD-kernberichten met hoge impact vandaag (alleen ADP en olievoorraden, laag). Zoekresultaten bevatten geen nieuws van de laatste 2 dagen; geen acute schok gevonden. Vrijdag NFP.",
  "totaal": 0,
  "niveau": "RUSTIG",
  "berichten": []
