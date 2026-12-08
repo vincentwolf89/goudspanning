@@ -1,8 +1,8 @@
-HANDELSDAG=2026-12-04
+HANDELSDAG=2026-12-07
 CIJFERSCORE=0
-NIEUWS=0
-TOTAAL=0
+NIEUWS=1
+TOTAAL=1
 NIVEAU=RUSTIG
 KANS_GROOT3=0.019
 AAN=-
-TEKST=Geen USD-berichten met hoge impact vandaag (maandag) en geen recente schok gevonden in zoekresultaten van de laatste 2 dagen. Later deze week: FOMC-besluit woensdag 9 dec en CPI donderdag 10 dec.
+TEKST=Goud rond $3.760-3.790, onder druk van sterke dollar en hoge rente. Markt prijst nagenoeg volledig een Fed-renteverhoging van 25bp in op woensdag; CPI volgt donderdag. Energieprijzen door Midden-Oosten-conflict. Geen acute schok.

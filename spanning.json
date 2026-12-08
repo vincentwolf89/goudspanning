@@ -1,18 +1,18 @@
 {
- "gemaakt": "2026-12-07T05:16Z",
- "handelsdag": "2026-12-04",
- "goud_slot": 3783.3,
+ "gemaakt": "2026-12-08T05:15Z",
+ "handelsdag": "2026-12-07",
+ "goud_slot": 3784.8,
  "cijferscore": 0,
  "signalen": {
   "model": {
    "aan": false,
-   "waarde": 0.067,
-   "uitleg": "kans op >= 3% bereik 7% (aan vanaf 15%)"
+   "waarde": 0.076,
+   "uitleg": "kans op >= 3% bereik 8% (aan vanaf 15%)"
   },
   "gvz": {
    "aan": false,
-   "waarde": 30.26,
-   "uitleg": "GVZ 30.3, rang 0.77, -5% in 5 d (aan bij rang >= 0,80 of +5%)"
+   "waarde": 30.28,
+   "uitleg": "GVZ 30.3, rang 0.77, -0% in 5 d (aan bij rang >= 0,80 of +5%)"
   },
   "reele_rente": {
    "aan": false,
@@ -21,13 +21,13 @@
   },
   "bodem_top": {
    "aan": false,
-   "waarde": 3.1,
+   "waarde": 3.12,
    "uitleg": "3.1 ATR boven de 250d-bodem, 15.6 ATR onder de top (aan binnen 1)"
   },
   "aandelen": {
    "aan": false,
-   "waarde": -0.0,
-   "uitleg": "S&P -1.5% vandaag / -0.0% in 5 d, VIX -9% in 5 d"
+   "waarde": -0.017,
+   "uitleg": "S&P -1.0% vandaag / -1.7% in 5 d, VIX +6% in 5 d"
   }
  },
  "kans_volgende_dag": {
@@ -35,9 +35,9 @@
   "daal2": 0.018,
   "val5_2d": 0.007
  },
- "nieuws": 0,
- "nieuws_tekst": "Geen USD-berichten met hoge impact vandaag (maandag) en geen recente schok gevonden in zoekresultaten van de laatste 2 dagen. Later deze week: FOMC-besluit woensdag 9 dec en CPI donderdag 10 dec.",
- "totaal": 0,
+ "nieuws": 1,
+ "nieuws_tekst": "Goud rond $3.760-3.790, onder druk van sterke dollar en hoge rente. Markt prijst nagenoeg volledig een Fed-renteverhoging van 25bp in op woensdag; CPI volgt donderdag. Energieprijzen door Midden-Oosten-conflict. Geen acute schok.",
+ "totaal": 1,
  "niveau": "RUSTIG",
  "berichten": []
 }
