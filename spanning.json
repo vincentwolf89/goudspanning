@@ -1,18 +1,18 @@
 {
- "gemaakt": "2026-12-08T05:15Z",
- "handelsdag": "2026-12-07",
- "goud_slot": 3784.8,
+ "gemaakt": "2026-12-09T05:15Z",
+ "handelsdag": "2026-12-08",
+ "goud_slot": 3797.1,
  "cijferscore": 0,
  "signalen": {
   "model": {
    "aan": false,
-   "waarde": 0.076,
-   "uitleg": "kans op >= 3% bereik 8% (aan vanaf 15%)"
+   "waarde": 0.066,
+   "uitleg": "kans op >= 3% bereik 7% (aan vanaf 15%)"
   },
   "gvz": {
    "aan": false,
-   "waarde": 30.28,
-   "uitleg": "GVZ 30.3, rang 0.77, -0% in 5 d (aan bij rang >= 0,80 of +5%)"
+   "waarde": 29.64,
+   "uitleg": "GVZ 29.6, rang 0.75, +1% in 5 d (aan bij rang >= 0,80 of +5%)"
   },
   "reele_rente": {
    "aan": false,
@@ -21,13 +21,13 @@
   },
   "bodem_top": {
    "aan": false,
-   "waarde": 3.12,
-   "uitleg": "3.1 ATR boven de 250d-bodem, 15.6 ATR onder de top (aan binnen 1)"
+   "waarde": 3.29,
+   "uitleg": "3.3 ATR boven de 250d-bodem, 15.8 ATR onder de top (aan binnen 1)"
   },
   "aandelen": {
    "aan": false,
-   "waarde": -0.017,
-   "uitleg": "S&P -1.0% vandaag / -1.7% in 5 d, VIX +6% in 5 d"
+   "waarde": -0.02,
+   "uitleg": "S&P +0.5% vandaag / -2.0% in 5 d, VIX +13% in 5 d"
   }
  },
  "kans_volgende_dag": {
@@ -36,8 +36,37 @@
   "val5_2d": 0.007
  },
  "nieuws": 1,
- "nieuws_tekst": "Goud rond $3.760-3.790, onder druk van sterke dollar en hoge rente. Markt prijst nagenoeg volledig een Fed-renteverhoging van 25bp in op woensdag; CPI volgt donderdag. Energieprijzen door Midden-Oosten-conflict. Geen acute schok.",
+ "nieuws_tekst": "Vandaag FOMC-besluit (14:00 ET) met verwachte renteverhoging naar 4,25% en persconferentie; morgen CPI. Goud zakte op 7 dec naar ca. $3.781 bij sterke dollar. Geen acute schok gemeld.",
  "totaal": 1,
  "niveau": "RUSTIG",
- "berichten": []
+ "berichten": [
+  {
+   "naam": "FOMC rentebesluit / verklaring / projecties",
+   "server": "2026-12-09 21:00",
+   "nl": "2026-12-09 20:00",
+   "kern": true,
+   "verwachting": "4.25%",
+   "vorige": "4.00%",
+   "verrassingsrisico": "middel",
+   "context": "Renteverhoging wordt verwacht; dot plot en toon kunnen verrassen.",
+   "pauze": false,
+   "pauze_van": "",
+   "pauze_tot": "",
+   "reden": ""
+  },
+  {
+   "naam": "FOMC persconferentie",
+   "server": "2026-12-09 21:30",
+   "nl": "2026-12-09 20:30",
+   "kern": true,
+   "verwachting": "",
+   "vorige": "",
+   "verrassingsrisico": "middel",
+   "context": "Toelichting van de voorzitter op het besluit.",
+   "pauze": false,
+   "pauze_van": "",
+   "pauze_tot": "",
+   "reden": ""
+  }
+ ]
 }
