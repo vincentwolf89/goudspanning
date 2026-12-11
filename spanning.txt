@@ -1,9 +1,8 @@
-HANDELSDAG=2026-12-09
-CIJFERSCORE=1
+HANDELSDAG=2026-12-10
+CIJFERSCORE=2
 NIEUWS=1
-TOTAAL=2
+TOTAAL=3
 NIVEAU=OPLETTEN
-KANS_GROOT3=0.033
-AAN=gvz
-TEKST=Vandaag 08:30 ET US CPI (kernbericht; verwachting -0,1% m/m, vorige 0,4%). Gisteren FOMC-besluit volgens de kalender (verwacht 4,25%, vorige 4,00%). Zoekresultaten bevatten geen nieuws van de laatste 2 dagen; geen acute schok bevestigd.
-BERICHT=2026.12.10 15:30|US CPI m/m|middel|-
+KANS_GROOT3=0.111
+AAN=gvz,aandelen
+TEKST=Geen hoogimpact-USD-berichten vandaag. Fed verhoogde op 9 dec de rente met 25bp en signaleert meer verhogingen in 2027; goud onder druk, dollar sterker. Tariefzorgen blijven een thema.

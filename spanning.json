@@ -1,18 +1,18 @@
 {
- "gemaakt": "2026-12-10T05:15Z",
- "handelsdag": "2026-12-09",
- "goud_slot": 3801.8,
- "cijferscore": 1,
+ "gemaakt": "2026-12-11T05:15Z",
+ "handelsdag": "2026-12-10",
+ "goud_slot": 3745.8,
+ "cijferscore": 2,
  "signalen": {
   "model": {
    "aan": false,
-   "waarde": 0.09,
+   "waarde": 0.095,
    "uitleg": "kans op >= 3% bereik 9% (aan vanaf 15%)"
   },
   "gvz": {
    "aan": true,
-   "waarde": 29.93,
-   "uitleg": "GVZ 29.9, rang 0.75, +6% in 5 d (aan bij rang >= 0,80 of +5%)"
+   "waarde": 30.9,
+   "uitleg": "GVZ 30.9, rang 0.79, +6% in 5 d (aan bij rang >= 0,80 of +5%)"
   },
   "reele_rente": {
    "aan": false,
@@ -21,38 +21,23 @@
   },
   "bodem_top": {
    "aan": false,
-   "waarde": 3.32,
-   "uitleg": "3.3 ATR boven de 250d-bodem, 15.8 ATR onder de top (aan binnen 1)"
+   "waarde": 2.73,
+   "uitleg": "2.7 ATR boven de 250d-bodem, 15.7 ATR onder de top (aan binnen 1)"
   },
   "aandelen": {
-   "aan": false,
-   "waarde": -0.019,
-   "uitleg": "S&P +0.0% vandaag / -1.9% in 5 d, VIX +13% in 5 d"
+   "aan": true,
+   "waarde": -0.049,
+   "uitleg": "S&P -2.9% vandaag / -4.9% in 5 d, VIX +42% in 5 d"
   }
  },
  "kans_volgende_dag": {
-  "groot3": 0.033,
-  "daal2": 0.024,
-  "val5_2d": 0.009
+  "groot3": 0.111,
+  "daal2": 0.052,
+  "val5_2d": 0.022
  },
  "nieuws": 1,
- "nieuws_tekst": "Vandaag 08:30 ET US CPI (kernbericht; verwachting -0,1% m/m, vorige 0,4%). Gisteren FOMC-besluit volgens de kalender (verwacht 4,25%, vorige 4,00%). Zoekresultaten bevatten geen nieuws van de laatste 2 dagen; geen acute schok bevestigd.",
- "totaal": 2,
+ "nieuws_tekst": "Geen hoogimpact-USD-berichten vandaag. Fed verhoogde op 9 dec de rente met 25bp en signaleert meer verhogingen in 2027; goud onder druk, dollar sterker. Tariefzorgen blijven een thema.",
+ "totaal": 3,
  "niveau": "OPLETTEN",
- "berichten": [
-  {
-   "naam": "US CPI m/m",
-   "server": "2026-12-10 15:30",
-   "nl": "2026-12-10 14:30",
-   "kern": true,
-   "verwachting": "-0.1%",
-   "vorige": "0.4%",
-   "verrassingsrisico": "middel",
-   "context": "Kernbericht direct na het FOMC-besluit van gisteren.",
-   "pauze": false,
-   "pauze_van": "",
-   "pauze_tot": "",
-   "reden": ""
-  }
- ]
+ "berichten": []
 }
