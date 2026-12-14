@@ -1,43 +1,43 @@
 {
- "gemaakt": "2026-12-11T05:15Z",
- "handelsdag": "2026-12-10",
- "goud_slot": 3745.8,
- "cijferscore": 2,
+ "gemaakt": "2026-12-14T05:16Z",
+ "handelsdag": "2026-12-11",
+ "goud_slot": 3743.7,
+ "cijferscore": 0,
  "signalen": {
   "model": {
    "aan": false,
-   "waarde": 0.095,
-   "uitleg": "kans op >= 3% bereik 9% (aan vanaf 15%)"
+   "waarde": 0.052,
+   "uitleg": "kans op >= 3% bereik 5% (aan vanaf 15%)"
   },
   "gvz": {
-   "aan": true,
-   "waarde": 30.9,
-   "uitleg": "GVZ 30.9, rang 0.79, +6% in 5 d (aan bij rang >= 0,80 of +5%)"
+   "aan": false,
+   "waarde": 29.47,
+   "uitleg": "GVZ 29.5, rang 0.73, -3% in 5 d (aan bij rang >= 0,80 of +5%)"
   },
   "reele_rente": {
    "aan": false,
-   "waarde": null,
-   "uitleg": "FRED niet bereikbaar - telt niet mee"
+   "waarde": -0.15,
+   "uitleg": "10j reele rente -0.15 pp in 5 d (aan vanaf +0,20; enige met richting: goud omlaag)"
   },
   "bodem_top": {
    "aan": false,
-   "waarde": 2.73,
-   "uitleg": "2.7 ATR boven de 250d-bodem, 15.7 ATR onder de top (aan binnen 1)"
+   "waarde": 2.77,
+   "uitleg": "2.8 ATR boven de 250d-bodem, 16.0 ATR onder de top (aan binnen 1)"
   },
   "aandelen": {
-   "aan": true,
-   "waarde": -0.049,
-   "uitleg": "S&P -2.9% vandaag / -4.9% in 5 d, VIX +42% in 5 d"
+   "aan": false,
+   "waarde": -0.032,
+   "uitleg": "S&P +0.3% vandaag / -3.2% in 5 d, VIX +7% in 5 d"
   }
  },
  "kans_volgende_dag": {
-  "groot3": 0.111,
-  "daal2": 0.052,
-  "val5_2d": 0.022
+  "groot3": 0.019,
+  "daal2": 0.018,
+  "val5_2d": 0.007
  },
- "nieuws": 1,
- "nieuws_tekst": "Geen hoogimpact-USD-berichten vandaag. Fed verhoogde op 9 dec de rente met 25bp en signaleert meer verhogingen in 2027; goud onder druk, dollar sterker. Tariefzorgen blijven een thema.",
- "totaal": 3,
- "niveau": "OPLETTEN",
+ "nieuws": 0,
+ "nieuws_tekst": "Geen USD-kernberichten vandaag; PPI volgt morgen. Geen recente schok gevonden in zoekresultaten van de laatste 2 dagen.",
+ "totaal": 0,
+ "niveau": "RUSTIG",
  "berichten": []
 }
