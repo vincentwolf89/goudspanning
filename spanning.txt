@@ -1,8 +1,10 @@
-HANDELSDAG=2026-12-11
+HANDELSDAG=2026-12-14
 CIJFERSCORE=0
-NIEUWS=0
-TOTAAL=0
+NIEUWS=1
+TOTAAL=1
 NIVEAU=RUSTIG
 KANS_GROOT3=0.019
 AAN=-
-TEKST=Geen USD-kernberichten vandaag; PPI volgt morgen. Geen recente schok gevonden in zoekresultaten van de laatste 2 dagen.
+TEKST=Vandaag US PPI en Core PPI (kernbericht, 14:30 NL). Zoekresultaten van de laatste 2 dagen geven geen bevestigde acute schok; gouddrivers blijven Fed-verwachtingen, reële rente en dollar.
+BERICHT=2026.12.15 15:30|US PPI m/m|middel|-
+BERICHT=2026.12.15 15:30|US Core PPI m/m|middel|-
