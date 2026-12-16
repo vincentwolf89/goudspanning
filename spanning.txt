@@ -1,10 +1,10 @@
-HANDELSDAG=2026-12-14
+HANDELSDAG=2026-12-15
 CIJFERSCORE=0
-NIEUWS=1
-TOTAAL=1
+NIEUWS=0
+TOTAAL=0
 NIVEAU=RUSTIG
 KANS_GROOT3=0.019
 AAN=-
-TEKST=Vandaag US PPI en Core PPI (kernbericht, 14:30 NL). Zoekresultaten van de laatste 2 dagen geven geen bevestigde acute schok; gouddrivers blijven Fed-verwachtingen, reële rente en dollar.
-BERICHT=2026.12.15 15:30|US PPI m/m|middel|-
-BERICHT=2026.12.15 15:30|US Core PPI m/m|middel|-
+TEKST=Geen recente (laatste 2 dagen) goudnieuws of schok gevonden in zoekresultaten; alleen routinebericht US Retail Sales vandaag.
+BERICHT=2026.12.16 15:30|US Retail Sales m/m|laag|-
+BERICHT=2026.12.16 15:30|US Core Retail Sales m/m|laag|-

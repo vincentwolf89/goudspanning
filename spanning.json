@@ -1,18 +1,18 @@
 {
- "gemaakt": "2026-12-15T05:15Z",
- "handelsdag": "2026-12-14",
- "goud_slot": 3689.6,
+ "gemaakt": "2026-12-16T05:15Z",
+ "handelsdag": "2026-12-15",
+ "goud_slot": 3738.1,
  "cijferscore": 0,
  "signalen": {
   "model": {
    "aan": false,
-   "waarde": 0.069,
-   "uitleg": "kans op >= 3% bereik 7% (aan vanaf 15%)"
+   "waarde": 0.076,
+   "uitleg": "kans op >= 3% bereik 8% (aan vanaf 15%)"
   },
   "gvz": {
    "aan": false,
-   "waarde": 30.58,
-   "uitleg": "GVZ 30.6, rang 0.78, +1% in 5 d (aan bij rang >= 0,80 of +5%)"
+   "waarde": 29.15,
+   "uitleg": "GVZ 29.1, rang 0.70, -2% in 5 d (aan bij rang >= 0,80 of +5%)"
   },
   "reele_rente": {
    "aan": false,
@@ -21,13 +21,13 @@
   },
   "bodem_top": {
    "aan": false,
-   "waarde": 2.26,
-   "uitleg": "2.3 ATR boven de 250d-bodem, 16.2 ATR onder de top (aan binnen 1)"
+   "waarde": 2.67,
+   "uitleg": "2.7 ATR boven de 250d-bodem, 15.8 ATR onder de top (aan binnen 1)"
   },
   "aandelen": {
    "aan": false,
    "waarde": -0.033,
-   "uitleg": "S&P -1.2% vandaag / -3.3% in 5 d, VIX +6% in 5 d"
+   "uitleg": "S&P -1.2% vandaag / -3.3% in 5 d, VIX +16% in 5 d"
   }
  },
  "kans_volgende_dag": {
@@ -35,34 +35,34 @@
   "daal2": 0.018,
   "val5_2d": 0.007
  },
- "nieuws": 1,
- "nieuws_tekst": "Vandaag US PPI en Core PPI (kernbericht, 14:30 NL). Zoekresultaten van de laatste 2 dagen geven geen bevestigde acute schok; gouddrivers blijven Fed-verwachtingen, reële rente en dollar.",
- "totaal": 1,
+ "nieuws": 0,
+ "nieuws_tekst": "Geen recente (laatste 2 dagen) goudnieuws of schok gevonden in zoekresultaten; alleen routinebericht US Retail Sales vandaag.",
+ "totaal": 0,
  "niveau": "RUSTIG",
  "berichten": [
   {
-   "naam": "US PPI m/m",
-   "server": "2026-12-15 15:30",
-   "nl": "2026-12-15 14:30",
-   "kern": true,
-   "verwachting": "-0.1%",
-   "vorige": "0.3%",
-   "verrassingsrisico": "middel",
-   "context": "Verwachte daling na +0.3%; afwijking kan rente- en dollarverwachtingen bewegen.",
+   "naam": "US Retail Sales m/m",
+   "server": "2026-12-16 15:30",
+   "nl": "2026-12-16 14:30",
+   "kern": false,
+   "verwachting": "0.0%",
+   "vorige": "0.2%",
+   "verrassingsrisico": "laag",
+   "context": "Routinecijfer consumentenbestedingen.",
    "pauze": false,
    "pauze_van": "",
    "pauze_tot": "",
    "reden": ""
   },
   {
-   "naam": "US Core PPI m/m",
-   "server": "2026-12-15 15:30",
-   "nl": "2026-12-15 14:30",
-   "kern": true,
-   "verwachting": "0.2%",
-   "vorige": "0.3%",
-   "verrassingsrisico": "middel",
-   "context": "Kern-PPI verwacht iets lager dan vorige maand.",
+   "naam": "US Core Retail Sales m/m",
+   "server": "2026-12-16 15:30",
+   "nl": "2026-12-16 14:30",
+   "kern": false,
+   "verwachting": "-0.1%",
+   "vorige": "0.6%",
+   "verrassingsrisico": "laag",
+   "context": "Routinecijfer consumentenbestedingen.",
    "pauze": false,
    "pauze_van": "",
    "pauze_tot": "",
