@@ -1,8 +1,8 @@
-HANDELSDAG=2026-12-17
+HANDELSDAG=2026-12-18
 CIJFERSCORE=0
 NIEUWS=0
 TOTAAL=0
 NIVEAU=RUSTIG
 KANS_GROOT3=0.019
 AAN=-
-TEKST=Geen USD-kernberichten met hoge impact vandaag in de kalender; zoekresultaten van de laatste 2 dagen tonen geen acute schok of nieuwe goudthema's.
+TEKST=Geen USD-kernberichten vandaag; Core PCE en Final GDP volgen woensdag. Zoekresultaten bevatten geen acute schok van de afgelopen 2 dagen.
