@@ -1,10 +1,8 @@
-HANDELSDAG=2026-12-22
+HANDELSDAG=2026-12-23
 CIJFERSCORE=0
-NIEUWS=1
-TOTAAL=1
+NIEUWS=0
+TOTAAL=0
 NIVEAU=RUSTIG
 KANS_GROOT3=0.019
 AAN=-
-TEKST=Vandaag Core PCE m/m (verwacht 0,2%, vorige 0,3%) als kernbericht, plus Final GDP. Zoekresultaten van de laatste 2 dagen tonen geen acute schok; goud kreeg op 18 dec een tweede wekelijkse daling.
-BERICHT=2026.12.23 15:30|Core PCE Price Index m/m|middel|-
-BERICHT=2026.12.23 15:30|Final GDP q/q|laag|-
+TEKST=Geen USD-kernberichten vandaag en geen recente schok in zoekresultaten van de laatste 2 dagen; rustige kerstdag-handel.

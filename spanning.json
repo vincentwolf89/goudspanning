@@ -1,18 +1,18 @@
 {
- "gemaakt": "2026-12-23T05:16Z",
- "handelsdag": "2026-12-22",
- "goud_slot": 3607.3,
+ "gemaakt": "2026-12-24T05:15Z",
+ "handelsdag": "2026-12-23",
+ "goud_slot": 3618.6,
  "cijferscore": 0,
  "signalen": {
   "model": {
    "aan": false,
-   "waarde": 0.027,
-   "uitleg": "kans op >= 3% bereik 3% (aan vanaf 15%)"
+   "waarde": 0.018,
+   "uitleg": "kans op >= 3% bereik 2% (aan vanaf 15%)"
   },
   "gvz": {
    "aan": false,
-   "waarde": 27.8,
-   "uitleg": "GVZ 27.8, rang 0.62, -5% in 5 d (aan bij rang >= 0,80 of +5%)"
+   "waarde": 26.96,
+   "uitleg": "GVZ 27.0, rang 0.53, -8% in 5 d (aan bij rang >= 0,80 of +5%)"
   },
   "reele_rente": {
    "aan": false,
@@ -21,13 +21,13 @@
   },
   "bodem_top": {
    "aan": false,
-   "waarde": 1.71,
-   "uitleg": "1.7 ATR boven de 250d-bodem, 18.6 ATR onder de top (aan binnen 1)"
+   "waarde": 1.88,
+   "uitleg": "1.9 ATR boven de 250d-bodem, 19.1 ATR onder de top (aan binnen 1)"
   },
   "aandelen": {
    "aan": false,
-   "waarde": 0.052,
-   "uitleg": "S&P +0.7% vandaag / +5.2% in 5 d, VIX -32% in 5 d"
+   "waarde": 0.058,
+   "uitleg": "S&P +0.8% vandaag / +5.8% in 5 d, VIX -34% in 5 d"
   }
  },
  "kans_volgende_dag": {
@@ -35,38 +35,9 @@
   "daal2": 0.018,
   "val5_2d": 0.007
  },
- "nieuws": 1,
- "nieuws_tekst": "Vandaag Core PCE m/m (verwacht 0,2%, vorige 0,3%) als kernbericht, plus Final GDP. Zoekresultaten van de laatste 2 dagen tonen geen acute schok; goud kreeg op 18 dec een tweede wekelijkse daling.",
- "totaal": 1,
+ "nieuws": 0,
+ "nieuws_tekst": "Geen USD-kernberichten vandaag en geen recente schok in zoekresultaten van de laatste 2 dagen; rustige kerstdag-handel.",
+ "totaal": 0,
  "niveau": "RUSTIG",
- "berichten": [
-  {
-   "naam": "Core PCE Price Index m/m",
-   "server": "2026-12-23 15:30",
-   "nl": "2026-12-23 14:30",
-   "kern": true,
-   "verwachting": "0.2%",
-   "vorige": "0.3%",
-   "verrassingsrisico": "middel",
-   "context": "Voorkeursinflatiemaat van de Fed; afwijking kan rente- en dollarverwachtingen en goud bewegen.",
-   "pauze": false,
-   "pauze_van": "",
-   "pauze_tot": "",
-   "reden": ""
-  },
-  {
-   "naam": "Final GDP q/q",
-   "server": "2026-12-23 15:30",
-   "nl": "2026-12-23 14:30",
-   "kern": false,
-   "verwachting": "4.3%",
-   "vorige": "4.3%",
-   "verrassingsrisico": "laag",
-   "context": "Derde raming, meestal weinig verrassend.",
-   "pauze": false,
-   "pauze_van": "",
-   "pauze_tot": "",
-   "reden": ""
-  }
- ]
+ "berichten": []
 }
