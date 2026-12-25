@@ -1,18 +1,18 @@
 {
- "gemaakt": "2026-12-24T05:15Z",
- "handelsdag": "2026-12-23",
- "goud_slot": 3618.6,
+ "gemaakt": "2026-12-25T05:16Z",
+ "handelsdag": "2026-12-24",
+ "goud_slot": 3646.7,
  "cijferscore": 0,
  "signalen": {
   "model": {
    "aan": false,
-   "waarde": 0.018,
-   "uitleg": "kans op >= 3% bereik 2% (aan vanaf 15%)"
+   "waarde": 0.012,
+   "uitleg": "kans op >= 3% bereik 1% (aan vanaf 15%)"
   },
   "gvz": {
    "aan": false,
-   "waarde": 26.96,
-   "uitleg": "GVZ 27.0, rang 0.53, -8% in 5 d (aan bij rang >= 0,80 of +5%)"
+   "waarde": 25.59,
+   "uitleg": "GVZ 25.6, rang 0.36, -7% in 5 d (aan bij rang >= 0,80 of +5%)"
   },
   "reele_rente": {
    "aan": false,
@@ -21,13 +21,13 @@
   },
   "bodem_top": {
    "aan": false,
-   "waarde": 1.88,
-   "uitleg": "1.9 ATR boven de 250d-bodem, 19.1 ATR onder de top (aan binnen 1)"
+   "waarde": 2.27,
+   "uitleg": "2.3 ATR boven de 250d-bodem, 19.9 ATR onder de top (aan binnen 1)"
   },
   "aandelen": {
    "aan": false,
-   "waarde": 0.058,
-   "uitleg": "S&P +0.8% vandaag / +5.8% in 5 d, VIX -34% in 5 d"
+   "waarde": 0.033,
+   "uitleg": "S&P +0.7% vandaag / +3.3% in 5 d, VIX -27% in 5 d"
   }
  },
  "kans_volgende_dag": {
@@ -36,7 +36,7 @@
   "val5_2d": 0.007
  },
  "nieuws": 0,
- "nieuws_tekst": "Geen USD-kernberichten vandaag en geen recente schok in zoekresultaten van de laatste 2 dagen; rustige kerstdag-handel.",
+ "nieuws_tekst": "Geen USD-kernberichten vandaag (eerste kerstdag); de laatste high-impact data (Core PCE, GDP) waren 23 december. Geen schok of nieuwe goudthema's in zoekresultaten van de laatste 2 dagen.",
  "totaal": 0,
  "niveau": "RUSTIG",
  "berichten": []

@@ -1,8 +1,8 @@
-HANDELSDAG=2026-12-23
+HANDELSDAG=2026-12-24
 CIJFERSCORE=0
 NIEUWS=0
 TOTAAL=0
 NIVEAU=RUSTIG
 KANS_GROOT3=0.019
 AAN=-
-TEKST=Geen USD-kernberichten vandaag en geen recente schok in zoekresultaten van de laatste 2 dagen; rustige kerstdag-handel.
+TEKST=Geen USD-kernberichten vandaag (eerste kerstdag); de laatste high-impact data (Core PCE, GDP) waren 23 december. Geen schok of nieuwe goudthema's in zoekresultaten van de laatste 2 dagen.
