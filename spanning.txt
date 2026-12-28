@@ -5,4 +5,4 @@ TOTAAL=0
 NIVEAU=RUSTIG
 KANS_GROOT3=0.019
 AAN=-
-TEKST=Geen USD-kernberichten vandaag (eerste kerstdag); de laatste high-impact data (Core PCE, GDP) waren 23 december. Geen schok of nieuwe goudthema's in zoekresultaten van de laatste 2 dagen.
+TEKST=Rustige dag: geen USD-berichten met hoge impact vandaag in de kalender en geen acute schok in recente zoekresultaten. FOMC-notulen staan pas op 30 december gepland.
