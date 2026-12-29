@@ -1,8 +1,8 @@
-HANDELSDAG=2026-12-24
+HANDELSDAG=2026-12-28
 CIJFERSCORE=0
 NIEUWS=0
 TOTAAL=0
 NIVEAU=RUSTIG
 KANS_GROOT3=0.019
 AAN=-
-TEKST=Rustige dag: geen USD-berichten met hoge impact vandaag in de kalender en geen acute schok in recente zoekresultaten. FOMC-notulen staan pas op 30 december gepland.
+TEKST=Geen USD-bericht met hoge impact vandaag; FOMC-notulen volgen pas morgen. Goud stond rond 21-23 dec onder druk door rentverhogingsverwachtingen en hogere rendementen; geen acute schok gemeld.
