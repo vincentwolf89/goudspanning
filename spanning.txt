@@ -1,8 +1,9 @@
-HANDELSDAG=2026-12-28
+HANDELSDAG=2026-12-29
 CIJFERSCORE=0
-NIEUWS=0
-TOTAAL=0
+NIEUWS=1
+TOTAAL=1
 NIVEAU=RUSTIG
 KANS_GROOT3=0.019
 AAN=-
-TEKST=Geen USD-bericht met hoge impact vandaag; FOMC-notulen volgen pas morgen. Goud stond rond 21-23 dec onder druk door rentverhogingsverwachtingen en hogere rendementen; geen acute schok gemeld.
+TEKST=Goud op weg naar slechtste jaar sinds 2013; verwachtingen van Fed-renteverhogingen en hardnekkige inflatie drukken, dunne feestdagenhandel. Vandaag FOMC-notulen (14:00 ET). Geen acute schok gemeld.
+BERICHT=2026.12.30 21:00|FOMC Meeting Minutes|middel|-
