@@ -1,33 +1,33 @@
 {
- "gemaakt": "2026-12-30T05:15Z",
- "handelsdag": "2026-12-29",
- "goud_slot": 3564.2,
+ "gemaakt": "2026-12-31T05:15Z",
+ "handelsdag": "2026-12-30",
+ "goud_slot": 3533.6,
  "cijferscore": 0,
  "signalen": {
   "model": {
    "aan": false,
-   "waarde": 0.02,
+   "waarde": 0.025,
    "uitleg": "kans op >= 3% bereik 2% (aan vanaf 15%)"
   },
   "gvz": {
    "aan": false,
-   "waarde": 27.0,
-   "uitleg": "GVZ 27.0, rang 0.53, -3% in 5 d (aan bij rang >= 0,80 of +5%)"
+   "waarde": 27.18,
+   "uitleg": "GVZ 27.2, rang 0.55, -2% in 5 d (aan bij rang >= 0,80 of +5%)"
   },
   "reele_rente": {
    "aan": false,
-   "waarde": 0.03,
-   "uitleg": "10j reele rente +0.03 pp in 5 d (aan vanaf +0,20; enige met richting: goud omlaag)"
+   "waarde": 0.02,
+   "uitleg": "10j reele rente +0.02 pp in 5 d (aan vanaf +0,20; enige met richting: goud omlaag)"
   },
   "bodem_top": {
    "aan": false,
-   "waarde": 1.48,
-   "uitleg": "1.5 ATR boven de 250d-bodem, 21.6 ATR onder de top (aan binnen 1)"
+   "waarde": 1.18,
+   "uitleg": "1.2 ATR boven de 250d-bodem, 22.3 ATR onder de top (aan binnen 1)"
   },
   "aandelen": {
    "aan": false,
-   "waarde": 0.006,
-   "uitleg": "S&P -0.3% vandaag / +0.6% in 5 d, VIX -9% in 5 d"
+   "waarde": 0.002,
+   "uitleg": "S&P -0.8% vandaag / +0.2% in 5 d, VIX -3% in 5 d"
   }
  },
  "kans_volgende_dag": {
@@ -35,24 +35,9 @@
   "daal2": 0.018,
   "val5_2d": 0.007
  },
- "nieuws": 1,
- "nieuws_tekst": "Goud op weg naar slechtste jaar sinds 2013; verwachtingen van Fed-renteverhogingen en hardnekkige inflatie drukken, dunne feestdagenhandel. Vandaag FOMC-notulen (14:00 ET). Geen acute schok gemeld.",
- "totaal": 1,
+ "nieuws": 0,
+ "nieuws_tekst": "Geen USD-berichten met hoge impact vandaag in de kalender; geen recente (laatste 2 dagen) zoekresultaten over een schok voor goud gevonden.",
+ "totaal": 0,
  "niveau": "RUSTIG",
- "berichten": [
-  {
-   "naam": "FOMC Meeting Minutes",
-   "server": "2026-12-30 21:00",
-   "nl": "2026-12-30 20:00",
-   "kern": true,
-   "verwachting": "",
-   "vorige": "",
-   "verrassingsrisico": "middel",
-   "context": "Notulen kunnen de verwachte renteverhogingen bevestigen of nuanceren.",
-   "pauze": false,
-   "pauze_van": "",
-   "pauze_tot": "",
-   "reden": ""
-  }
- ]
+ "berichten": []
 }
