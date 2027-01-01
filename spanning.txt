@@ -1,8 +1,8 @@
-HANDELSDAG=2026-12-30
-CIJFERSCORE=0
+HANDELSDAG=2026-12-31
+CIJFERSCORE=1
 NIEUWS=0
-TOTAAL=0
+TOTAAL=1
 NIVEAU=RUSTIG
-KANS_GROOT3=0.019
-AAN=-
-TEKST=Geen USD-berichten met hoge impact vandaag in de kalender; geen recente (laatste 2 dagen) zoekresultaten over een schok voor goud gevonden.
+KANS_GROOT3=0.033
+AAN=gvz
+TEKST=Rustige nieuwsdag: 1 januari, Amerikaanse feestdag zonder High-impact USD-berichten. Laatste zoekresultaten: goud zwak in 2026 door sterkere dollar en hawkish Fed; geen acute schok gevonden.

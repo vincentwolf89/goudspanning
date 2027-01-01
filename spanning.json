@@ -1,43 +1,43 @@
 {
- "gemaakt": "2026-12-31T05:15Z",
- "handelsdag": "2026-12-30",
- "goud_slot": 3533.6,
- "cijferscore": 0,
+ "gemaakt": "2027-01-01T05:15Z",
+ "handelsdag": "2026-12-31",
+ "goud_slot": 3596.7,
+ "cijferscore": 1,
  "signalen": {
   "model": {
    "aan": false,
-   "waarde": 0.025,
-   "uitleg": "kans op >= 3% bereik 2% (aan vanaf 15%)"
+   "waarde": 0.033,
+   "uitleg": "kans op >= 3% bereik 3% (aan vanaf 15%)"
   },
   "gvz": {
-   "aan": false,
-   "waarde": 27.18,
-   "uitleg": "GVZ 27.2, rang 0.55, -2% in 5 d (aan bij rang >= 0,80 of +5%)"
+   "aan": true,
+   "waarde": 28.37,
+   "uitleg": "GVZ 28.4, rang 0.66, +5% in 5 d (aan bij rang >= 0,80 of +5%)"
   },
   "reele_rente": {
    "aan": false,
-   "waarde": 0.02,
-   "uitleg": "10j reele rente +0.02 pp in 5 d (aan vanaf +0,20; enige met richting: goud omlaag)"
+   "waarde": 0.04,
+   "uitleg": "10j reele rente +0.04 pp in 5 d (aan vanaf +0,20; enige met richting: goud omlaag)"
   },
   "bodem_top": {
    "aan": false,
-   "waarde": 1.18,
-   "uitleg": "1.2 ATR boven de 250d-bodem, 22.3 ATR onder de top (aan binnen 1)"
+   "waarde": 1.89,
+   "uitleg": "1.9 ATR boven de 250d-bodem, 21.9 ATR onder de top (aan binnen 1)"
   },
   "aandelen": {
    "aan": false,
-   "waarde": 0.002,
-   "uitleg": "S&P -0.8% vandaag / +0.2% in 5 d, VIX -3% in 5 d"
+   "waarde": -0.015,
+   "uitleg": "S&P -0.9% vandaag / -1.5% in 5 d, VIX +13% in 5 d"
   }
  },
  "kans_volgende_dag": {
-  "groot3": 0.019,
-  "daal2": 0.018,
-  "val5_2d": 0.007
+  "groot3": 0.033,
+  "daal2": 0.024,
+  "val5_2d": 0.009
  },
  "nieuws": 0,
- "nieuws_tekst": "Geen USD-berichten met hoge impact vandaag in de kalender; geen recente (laatste 2 dagen) zoekresultaten over een schok voor goud gevonden.",
- "totaal": 0,
+ "nieuws_tekst": "Rustige nieuwsdag: 1 januari, Amerikaanse feestdag zonder High-impact USD-berichten. Laatste zoekresultaten: goud zwak in 2026 door sterkere dollar en hawkish Fed; geen acute schok gevonden.",
+ "totaal": 1,
  "niveau": "RUSTIG",
  "berichten": []
 }
